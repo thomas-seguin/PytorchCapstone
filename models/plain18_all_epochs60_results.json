@@ -1,0 +1,15 @@
+{
+ "name": "plain18_all_epochs60",
+ "label": "Plain-18",
+ "model": "Net",
+ "classes": 101,
+ "recipe": "original",
+ "label_smoothing": 0.0,
+ "weight_decay": 0.0005,
+ "strong_aug": false,
+ "epochs": 60,
+ "seed": 42,
+ "test_top1": 71.4,
+ "test_top5": 90.6,
+ "history": "models/plain18_all_epochs60_history.json"
+}

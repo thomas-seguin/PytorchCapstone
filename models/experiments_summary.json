@@ -1,0 +1,47 @@
+[
+ {
+  "name": "plain18_s20_combined",
+  "model": "Net",
+  "classes": "subset20",
+  "label_smoothing": 0.1,
+  "weight_decay": 0.001,
+  "strong_aug": true,
+  "seed": 42,
+  "best_val_acc": 67.86666666666666,
+  "final_train_acc": 62.64136904761905,
+  "final_gap": -4.958630952380943,
+  "test_top1": 73.7,
+  "test_top5": 95.9,
+  "minutes": 17.188690495491027
+ },
+ {
+  "name": "resnet18full_all_combined",
+  "model": "ResNetModelFull",
+  "classes": "all",
+  "label_smoothing": 0.1,
+  "weight_decay": 0.001,
+  "strong_aug": true,
+  "seed": 42,
+  "best_val_acc": 76.35643564356435,
+  "final_train_acc": 80.6875587406015,
+  "final_gap": 4.33112309703715,
+  "test_top1": 80.88712871287129,
+  "test_top5": 95.21188118811881,
+  "minutes": 105.5684323390325
+ },
+ {
+  "name": "plain18_all_combined",
+  "model": "Net",
+  "classes": "all",
+  "label_smoothing": 0.1,
+  "weight_decay": 0.001,
+  "strong_aug": true,
+  "seed": 42,
+  "best_val_acc": 67.18151815181518,
+  "final_train_acc": 62.16224154135338,
+  "final_gap": -5.019276610461802,
+  "test_top1": 72.1069306930693,
+  "test_top5": 91.44554455445545,
+  "minutes": 88.51573015848795
+ }
+]

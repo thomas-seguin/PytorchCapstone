@@ -1,0 +1,16 @@
+{
+ "name": "plain18_s20_combined",
+ "label": "Plain-18 + combined",
+ "model": "Net",
+ "classes": 20,
+ "recipe": "combined",
+ "label_smoothing": 0.1,
+ "weight_decay": 0.001,
+ "strong_aug": true,
+ "epochs": 60,
+ "seed": 42,
+ "test_top1": 73.7,
+ "test_top5": 95.9,
+ "history": "models/plain18_s20_combined_history.json",
+ "minutes": 17.2
+}

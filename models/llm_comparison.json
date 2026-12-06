@@ -1,0 +1,346 @@
+{
+ "cnn_run": "resnet18full_all_combined",
+ "llm_model": "claude-sonnet-5-5",
+ "results": [
+  {
+   "image": "sushi/3491909",
+   "true": "sushi",
+   "cnn_pred": "sushi",
+   "cnn_conf": 0.8957,
+   "cnn_top5": [
+    "sushi",
+    "mussels",
+    "sashimi",
+    "oysters",
+    "cup_cakes"
+   ],
+   "cnn_seconds": 0.013996362686157227,
+   "llm_pred": "sushi",
+   "llm_reason": "A platter of maki rolls with rice and nori, nigiri topped with salmon and shrimp, and a hand roll cone.",
+   "llm_seconds": 2.8010306358337402
+  },
+  {
+   "image": "pizza/138961",
+   "true": "pizza",
+   "cnn_pred": "pizza",
+   "cnn_conf": 0.3079,
+   "cnn_top5": [
+    "pizza",
+    "huevos_rancheros",
+    "ravioli",
+    "lasagna",
+    "gnocchi"
+   ],
+   "cnn_seconds": 0.008840084075927734,
+   "llm_pred": "pizza",
+   "llm_reason": "Pepperoni slices with melted cheese on a thin crust sit on a paper plate, next to a red pepper flake shaker and a cup branded 'Pizza'.",
+   "llm_seconds": 1.7824804782867432
+  },
+  {
+   "image": "french_fries/1101970",
+   "true": "french_fries",
+   "cnn_pred": "onion_rings",
+   "cnn_conf": 0.4045,
+   "cnn_top5": [
+    "onion_rings",
+    "french_fries",
+    "fried_calamari",
+    "fish_and_chips",
+    "grilled_cheese_sandwich"
+   ],
+   "cnn_seconds": 0.008892059326171875,
+   "llm_pred": "french_fries",
+   "llm_reason": "A pile of golden, battered-looking fried potato strips on a white plate, with a burger partly visible in the background.",
+   "llm_seconds": 1.4551901817321777
+  },
+  {
+   "image": "onion_rings/3620283",
+   "true": "onion_rings",
+   "cnn_pred": "onion_rings",
+   "cnn_conf": 0.8525,
+   "cnn_top5": [
+    "onion_rings",
+    "french_fries",
+    "fried_calamari",
+    "churros",
+    "fish_and_chips"
+   ],
+   "cnn_seconds": 0.007924318313598633,
+   "llm_pred": "onion_rings",
+   "llm_reason": "A white bowl holds large golden-brown ring-shaped pieces with a thick battered coating, typical of fried onion rings.",
+   "llm_seconds": 2.3343286514282227
+  },
+  {
+   "image": "ramen/204042",
+   "true": "ramen",
+   "cnn_pred": "ramen",
+   "cnn_conf": 0.2391,
+   "cnn_top5": [
+    "ramen",
+    "seaweed_salad",
+    "grilled_salmon",
+    "ravioli",
+    "scallops"
+   ],
+   "cnn_seconds": 0.00832819938659668,
+   "llm_pred": "ramen",
+   "llm_reason": "A bowl of creamy white tonkotsu-style broth with thin noodles, chopped scallions, sliced mushrooms, sesame seeds and a spicy miso paste on top.",
+   "llm_seconds": 1.8312773704528809
+  },
+  {
+   "image": "pho/180019",
+   "true": "pho",
+   "cnn_pred": "pho",
+   "cnn_conf": 0.2947,
+   "cnn_top5": [
+    "pho",
+    "beef_carpaccio",
+    "beet_salad",
+    "caprese_salad",
+    "greek_salad"
+   ],
+   "cnn_seconds": 0.008522987365722656,
+   "llm_pred": "pho",
+   "llm_reason": "A clear brown broth in a white bowl holds beef meatballs, tripe, rare beef, Thai basil leaves and greens, which are typical pho toppings.",
+   "llm_seconds": 2.519688606262207
+  },
+  {
+   "image": "steak/1882831",
+   "true": "steak",
+   "cnn_pred": "prime_rib",
+   "cnn_conf": 0.1747,
+   "cnn_top5": [
+    "prime_rib",
+    "steak",
+    "pork_chop",
+    "filet_mignon",
+    "ramen"
+   ],
+   "cnn_seconds": 0.008953094482421875,
+   "llm_pred": "pork_chop",
+   "llm_reason": "A thick, seared, browned cut of meat sits in pan juices beside mashed potatoes, which looks more like a pork chop than a steak or filet mignon.",
+   "llm_seconds": 1.201594352722168
+  },
+  {
+   "image": "filet_mignon/1524699",
+   "true": "filet_mignon",
+   "cnn_pred": "steak",
+   "cnn_conf": 0.3087,
+   "cnn_top5": [
+    "steak",
+    "prime_rib",
+    "filet_mignon",
+    "pork_chop",
+    "baby_back_ribs"
+   ],
+   "cnn_seconds": 0.008275270462036133,
+   "llm_pred": "filet_mignon",
+   "llm_reason": "A thick, round, seared beef medallion sits in brown jus with mashed potatoes, a roasted garlic bulb and a chive garnish, which is typical of a filet mignon plate.",
+   "llm_seconds": 2.4401628971099854
+  },
+  {
+   "image": "prime_rib/3696597",
+   "true": "prime_rib",
+   "cnn_pred": "prime_rib",
+   "cnn_conf": 0.7589,
+   "cnn_top5": [
+    "prime_rib",
+    "steak",
+    "filet_mignon",
+    "baby_back_ribs",
+    "pork_chop"
+   ],
+   "cnn_seconds": 0.008610010147094727,
+   "llm_pred": "prime_rib",
+   "llm_reason": "A thick slice of medium-rare roast beef with a seasoned crust and fat cap sits beside a twice-baked potato and crispy fried onion strings.",
+   "llm_seconds": 1.6546356678009033
+  },
+  {
+   "image": "chocolate_cake/149797",
+   "true": "chocolate_cake",
+   "cnn_pred": "chocolate_mousse",
+   "cnn_conf": 0.705,
+   "cnn_top5": [
+    "chocolate_mousse",
+    "chocolate_cake",
+    "tiramisu",
+    "ice_cream",
+    "cup_cakes"
+   ],
+   "cnn_seconds": 0.008520841598510742,
+   "llm_pred": "chocolate_cake",
+   "llm_reason": "A small round cake covered in glossy chocolate ganache glaze, topped with a chocolate plaque and a chocolate macaron.",
+   "llm_seconds": 1.4893951416015625
+  },
+  {
+   "image": "chocolate_mousse/3577364",
+   "true": "chocolate_mousse",
+   "cnn_pred": "chocolate_cake",
+   "cnn_conf": 0.4486,
+   "cnn_top5": [
+    "chocolate_cake",
+    "chocolate_mousse",
+    "ice_cream",
+    "cup_cakes",
+    "donuts"
+   ],
+   "cnn_seconds": 0.00847482681274414,
+   "llm_pred": "chocolate_cake",
+   "llm_reason": "A small cake with a glossy chocolate ganache top, a chocolate band with gold flecks around the sides, and a white chocolate plaque on top.",
+   "llm_seconds": 1.5496280193328857
+  },
+  {
+   "image": "carrot_cake/3561696",
+   "true": "carrot_cake",
+   "cnn_pred": "carrot_cake",
+   "cnn_conf": 0.9973,
+   "cnn_top5": [
+    "carrot_cake",
+    "red_velvet_cake",
+    "cheesecake",
+    "fried_rice",
+    "sushi"
+   ],
+   "cnn_seconds": 0.008548498153686523,
+   "llm_pred": "carrot_cake",
+   "llm_reason": "A slice of spiced brown cake with walnut pieces inside, topped with cream cheese frosting, shredded coconut, walnuts, and dried apricot pieces.",
+   "llm_seconds": 1.6638853549957275
+  },
+  {
+   "image": "hamburger/740621",
+   "true": "hamburger",
+   "cnn_pred": "french_toast",
+   "cnn_conf": 0.0864,
+   "cnn_top5": [
+    "french_toast",
+    "hot_dog",
+    "garlic_bread",
+    "pulled_pork_sandwich",
+    "pancakes"
+   ],
+   "cnn_seconds": 0.008870601654052734,
+   "llm_pred": "pulled_pork_sandwich",
+   "llm_reason": "An open-faced soft bun sits beside shredded, barbecue-sauced pork with melted cheese, served with a pickle, kale and slaw.",
+   "llm_seconds": 1.4980700016021729
+  },
+  {
+   "image": "tacos/3152735",
+   "true": "tacos",
+   "cnn_pred": "tacos",
+   "cnn_conf": 0.76,
+   "cnn_top5": [
+    "tacos",
+    "huevos_rancheros",
+    "pad_thai",
+    "grilled_salmon",
+    "fried_rice"
+   ],
+   "cnn_seconds": 0.008447885513305664,
+   "llm_pred": "tacos",
+   "llm_reason": "A folded corn tortilla filled with fried fish or meat, pico de gallo, shredded cheese and a lime wedge sits beside Spanish rice and refried beans on a plate.",
+   "llm_seconds": 1.6307334899902344
+  },
+  {
+   "image": "dumplings/1316756",
+   "true": "dumplings",
+   "cnn_pred": "dumplings",
+   "cnn_conf": 0.5022,
+   "cnn_top5": [
+    "dumplings",
+    "cup_cakes",
+    "cheesecake",
+    "escargots",
+    "macarons"
+   ],
+   "cnn_seconds": 0.008669376373291016,
+   "llm_pred": "dumplings",
+   "llm_reason": "Pleated, swirl-topped soup dumplings (xiao long bao) sit in a bamboo steamer basket lined with paper.",
+   "llm_seconds": 1.7041704654693604
+  },
+  {
+   "image": "bibimbap/3115201",
+   "true": "bibimbap",
+   "cnn_pred": "bibimbap",
+   "cnn_conf": 0.1537,
+   "cnn_top5": [
+    "bibimbap",
+    "peking_duck",
+    "beef_tartare",
+    "chicken_wings",
+    "pulled_pork_sandwich"
+   ],
+   "cnn_seconds": 0.008578062057495117,
+   "llm_pred": "bibimbap",
+   "llm_reason": "Purple rice with shredded daikon, lettuce, sliced cucumber, and a mound of sesame-topped red gochujang-style sauce are typical bibimbap components.",
+   "llm_seconds": 1.5233490467071533
+  },
+  {
+   "image": "caesar_salad/2521424",
+   "true": "caesar_salad",
+   "cnn_pred": "caesar_salad",
+   "cnn_conf": 0.9385,
+   "cnn_top5": [
+    "caesar_salad",
+    "spring_rolls",
+    "greek_salad",
+    "tacos",
+    "beet_salad"
+   ],
+   "cnn_seconds": 0.008156776428222656,
+   "llm_pred": "caesar_salad",
+   "llm_reason": "Romaine lettuce leaves topped with shaved parmesan, croutons, and creamy dressing, served with a soft-boiled egg.",
+   "llm_seconds": 1.5036365985870361
+  },
+  {
+   "image": "ice_cream/1176281",
+   "true": "ice_cream",
+   "cnn_pred": "ice_cream",
+   "cnn_conf": 0.3848,
+   "cnn_top5": [
+    "ice_cream",
+    "chocolate_mousse",
+    "panna_cotta",
+    "cheesecake",
+    "strawberry_shortcake"
+   ],
+   "cnn_seconds": 0.007961511611938477,
+   "llm_pred": "frozen_yogurt",
+   "llm_reason": "A smooth, pale white scoop sits in a footed glass dessert dish with spoons on a doily-lined plate, and its creamy, slightly tangy look suggests frozen yogurt rather than ice cream.",
+   "llm_seconds": 1.729118824005127
+  },
+  {
+   "image": "waffles/1055825",
+   "true": "waffles",
+   "cnn_pred": "waffles",
+   "cnn_conf": 0.9777,
+   "cnn_top5": [
+    "waffles",
+    "bread_pudding",
+    "apple_pie",
+    "french_toast",
+    "pancakes"
+   ],
+   "cnn_seconds": 0.008352279663085938,
+   "llm_pred": "waffles",
+   "llm_reason": "A golden, grid-textured waffle on a white plate is topped with whipped cream and drizzled with chocolate sauce.",
+   "llm_seconds": 1.3491511344909668
+  },
+  {
+   "image": "apple_pie/1364847",
+   "true": "apple_pie",
+   "cnn_pred": "apple_pie",
+   "cnn_conf": 0.9352,
+   "cnn_top5": [
+    "apple_pie",
+    "baklava",
+    "bread_pudding",
+    "cheesecake",
+    "carrot_cake"
+   ],
+   "cnn_seconds": 0.007789134979248047,
+   "llm_pred": "apple_pie",
+   "llm_reason": "A slice with a thin pastry crust, a thick filling of chunky apple pieces, and a golden crumb streusel topping.",
+   "llm_seconds": 1.7052385807037354
+  }
+ ]
+}

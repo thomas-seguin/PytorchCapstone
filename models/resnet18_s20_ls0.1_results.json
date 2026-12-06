@@ -1,0 +1,15 @@
+{
+ "name": "resnet18_s20_ls0.1",
+ "label": "ResNet-18 + label smoothing 0.1",
+ "model": "ResNetModel",
+ "classes": 20,
+ "recipe": "label smoothing 0.1",
+ "label_smoothing": 0.1,
+ "weight_decay": 0.0005,
+ "strong_aug": false,
+ "epochs": 60,
+ "seed": 42,
+ "test_top1": 77.54,
+ "test_top5": 96.06,
+ "history": "models/resnet18_s20_ls0.1_history.json"
+}

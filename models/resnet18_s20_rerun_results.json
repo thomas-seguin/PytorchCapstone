@@ -1,0 +1,15 @@
+{
+ "name": "resnet18_s20_rerun",
+ "label": "ResNet-18 (repeat run)",
+ "model": "ResNetModel",
+ "classes": 20,
+ "recipe": "original",
+ "label_smoothing": 0.0,
+ "weight_decay": 0.0005,
+ "strong_aug": false,
+ "epochs": 60,
+ "seed": 42,
+ "test_top1": null,
+ "test_top5": null,
+ "history": "models/resnet18_all_epochs60_history.json"
+}

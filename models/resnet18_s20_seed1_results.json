@@ -1,0 +1,15 @@
+{
+ "name": "resnet18_s20_seed1",
+ "label": "ResNet-18 (seed 1)",
+ "model": "ResNetModel",
+ "classes": 20,
+ "recipe": "original",
+ "label_smoothing": 0.0,
+ "weight_decay": 0.0005,
+ "strong_aug": false,
+ "epochs": 60,
+ "seed": 1,
+ "test_top1": 76.44,
+ "test_top5": 95.8,
+ "history": "models/resnet18_s20_seed1_history.json"
+}

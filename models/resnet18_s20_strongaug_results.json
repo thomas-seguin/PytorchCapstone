@@ -1,0 +1,15 @@
+{
+ "name": "resnet18_s20_strongaug",
+ "label": "ResNet-18 + strong aug",
+ "model": "ResNetModel",
+ "classes": 20,
+ "recipe": "strong aug",
+ "label_smoothing": 0.0,
+ "weight_decay": 0.0005,
+ "strong_aug": true,
+ "epochs": 60,
+ "seed": 42,
+ "test_top1": 80.64,
+ "test_top5": 97.84,
+ "history": "models/resnet18_s20_strongaug_history.json"
+}

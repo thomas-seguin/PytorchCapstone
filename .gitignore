@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environment and IDE settings
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Dataset: download it separately (see README)
+data/
+
+# Training checkpoints (about 350 MB in total); the results and history JSON files are kept
+models/*.pth
+
+# Secrets
+.env

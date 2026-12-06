@@ -1,0 +1,10 @@
+# For GPU training, install torch and torchvision from the PyTorch index for your CUDA version
+# (see https://pytorch.org/get-started/locally/); the versions below are the ones the project used.
+torch==2.15.0
+torchvision==0.29.2
+numpy==2.5.5
+matplotlib==3.11.2
+pillow==13.0.0
+streamlit==1.68.0
+anthropic==2.17.0
+notebook
